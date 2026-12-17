@@ -2,6 +2,8 @@
 
 A quiz app built with Flutter and Dart. It works in English and Arabic.
 
+**[Try it in your browser](https://ahmedgoda2.github.io/quiz_app/)**
+
 | Home | Question | Result |
 | --- | --- | --- |
 | ![Home screen](docs/home.png) | ![Question screen](docs/question.png) | ![Result screen](docs/result.png) |

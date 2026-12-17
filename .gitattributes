@@ -1,0 +1,7 @@
+# Files that Flutter generates are not counted in the language bar.
+android/** linguist-generated
+ios/** linguist-generated
+linux/** linguist-generated
+macos/** linguist-generated
+web/** linguist-generated
+windows/** linguist-generated
