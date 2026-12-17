@@ -1,17 +1,41 @@
-# quizz_app
+# Quiz App
 
-A new Flutter project.
+A quiz app built with Flutter and Dart. It works in English and Arabic.
 
-## Getting Started
+| Home | Question | Result |
+| --- | --- | --- |
+| ![Home screen](docs/home.png) | ![Question screen](docs/question.png) | ![Result screen](docs/result.png) |
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- Four topics: science, geography, technology and general knowledge
+- Three difficulty levels
+- A 20-second timer for each question
+- A short explanation after every answer
+- Your own questions, saved on the device
+- Best score and recent results
+- Share your result
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+The questions themselves are in English. The Arabic option translates the rest
+of the app.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run it
+
+You need [Flutter](https://docs.flutter.dev/get-started/install).
+
+```
+flutter pub get
+flutter run
+```
+
+Run the tests:
+
+```
+flutter test
+```
+
+## Built with
+
+- Flutter and Dart
+- [shared_preferences](https://pub.dev/packages/shared_preferences) to save scores, settings and questions
+- [share_plus](https://pub.dev/packages/share_plus) to share results
